@@ -1,11 +1,20 @@
 <h1 align="center">Hi 👋, I'm Dhruv Agrawat</h1>
-<h3 align="center">A passionate Softwere developer from India</h3>
+<h3 align="center">Software developer from India, building products at <a href="https://quadcydle-com.vercel.app">Quadcydle</a></h3>
 
-- 🌱 I’m currently learning **Development**
+<p align="center"><a href="https://dhruvagrawat.com">dhruvagrawat.com</a></p>
 
+### 🚀 Featured projects
 
-- 📫 How to reach me **agrawatdhruv@gmail.com**
+| Project | What it is |
+|---|---|
+| [Hide & Speak](https://github.com/dhruvagrawat/hide-and-speak) | Privacy-first chat app with hidden-image messages (Expo + Supabase, self-hostable) |
+| [Voltbot / Dino](https://github.com/dhruvagrawat/dino) | Offline neon-arcade endless runner for Android + marketing site (Expo, Next.js) |
+| [Nakime Volt](https://github.com/dhruvagrawat/nakime) | Self-hosted cybersecurity monitoring dashboard (Wazuh, Suricata, network analytics) |
+| [Applyo](https://github.com/dhruvagrawat/app-applyo) | AI job-application assistant: tailored resumes, cover letters, ATS analysis |
+| [dhruvagrawat.com](https://github.com/dhruvagrawat/dhruvagrawat.com) | My website: portfolio, writing, travel journal and 30+ free web tools |
+| [HackCBS 6.0](https://github.com/dhruvagrawat/HackCBS6.0) | Healthcare appointment app, built at the HackCBS 6.0 hackathon |
 
+- 📫 Reach me at **agrawatdhruv@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
