@@ -1,35 +1,135 @@
-<h1 align="center">Hi 👋, I'm Dhruv Agrawat</h1>
-<h3 align="center">Software developer from India, building products at <a href="https://quadcydle-com.vercel.app">Quadcydle</a></h3>
+<h1 align="center">Hi, I'm Dhruv Agrawat 👋</h1>
 
-<p align="center"><a href="https://dhruvagrawat.com">dhruvagrawat.com</a></p>
-
-### 🚀 Featured projects
-
-| Project | What it is |
-|---|---|
-| [Hide & Speak](https://github.com/dhruvagrawat/hide-and-speak) | Privacy-first chat app with hidden-image messages (Expo + Supabase, self-hostable) |
-| [Voltbot / Dino](https://github.com/dhruvagrawat/dino) | Offline neon-arcade endless runner for Android + marketing site (Expo, Next.js) |
-| [Nakime Volt](https://github.com/dhruvagrawat/nakime) | Self-hosted cybersecurity monitoring dashboard (Wazuh, Suricata, network analytics) |
-| [Applyo](https://github.com/dhruvagrawat/app-applyo) | AI job-application assistant: tailored resumes, cover letters, ATS analysis |
-| [dhruvagrawat.com](https://github.com/dhruvagrawat/dhruvagrawat.com) | My website: portfolio, writing, travel journal and 30+ free web tools |
-| [HackCBS 6.0](https://github.com/dhruvagrawat/HackCBS6.0) | Healthcare appointment app, built at the HackCBS 6.0 hackathon |
-
-- 📫 Reach me at **agrawatdhruv@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/dhruvagrawat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dhruvagrawat" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/dhruvagrawat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhruvagrawat" height="30" width="40" /></a>
-<a href="https://instagram.com/dhruvagrawat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dhruvagrawat" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dhruvagrawat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dhruvagrawat" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/dhruvagrawat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="dhruvagrawat" height="30" width="40" /></a>
+<p align="center">
+  Software developer from Delhi, India. I build products at <a href="https://quadcydle.com">Quadcydle</a>:<br/>
+  web apps, mobile apps, browser simulations and tools that run entirely on your device.
 </p>
 
-![Leetcode Stats](https://leetcard.jacoblin.cool/dhruvagrawat?theme=dark&font=Noto%20Serif%20Georgian&ext=heatmap)
+<p align="center">
+  <a href="https://dhruvagrawat.com"><img src="https://img.shields.io/badge/dhruvagrawat.com-111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://dhruvagrawat.com/projects"><img src="https://img.shields.io/badge/All_projects-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="All projects" /></a>
+  <a href="https://linkedin.com/in/dhruvagrawat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/dhruvagrawat"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:agrawatdhruv@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## ✨ Featured work
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvagrawat&show_icons=true&locale=en&layout=compact" alt="dhruvagrawat" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fly-brain-sim.vercel.app"><img src="assets/flybrain.gif" alt="Flybrain demo" width="100%" /></a>
+<h3><a href="https://fly-brain-sim.vercel.app">Flybrain</a></h3>
+All 138,639 neurons of the fruit-fly brain, simulated in your browser. Stimulate a cell type and watch the signal spread.<br/>
+<sub>Python · Numba · WebGL · Next.js</sub><br/>
+<a href="https://fly-brain-sim.vercel.app">▶ Live</a> · <a href="https://github.com/dhruvagrawat/fly-brain-sim">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sonos.dhruvagrawat.com"><img src="assets/sonolith.gif" alt="Sonolith demo" width="100%" /></a>
+<h3><a href="https://sonos.dhruvagrawat.com">Sonolith</a></h3>
+Turns any sound into living geometry: 20 audio-reactive WebGL and canvas modes, all in the browser.<br/>
+<sub>WebGL · GLSL · Web Audio</sub><br/>
+<a href="https://sonos.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/sonolith">🔒 Code (private)</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://jobsearch.dhruvagrawat.com"><img src="assets/rolewire.gif" alt="Rolewire demo" width="100%" /></a>
+<h3><a href="https://jobsearch.dhruvagrawat.com">Rolewire</a></h3>
+Fresh software jobs straight from company career pages, with a Kanban tracker on web, mobile and Chrome.<br/>
+<sub>Next.js · Expo · Supabase · Workers</sub><br/>
+<a href="https://jobsearch.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/rolewire">🔒 Code (private)</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://argos.dhruvagrawat.com"><img src="assets/argos.gif" alt="Argos demo" width="100%" /></a>
+<h3><a href="https://argos.dhruvagrawat.com">Argos</a></h3>
+3D-printing store with instant quotes: drop in an STL and it measures the real volume in your browser.<br/>
+<sub>Next.js · React Three Fiber · Supabase</sub><br/>
+<a href="https://argos.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/argos">🔒 Code (private)</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dhruvagrawat/kairos"><img src="assets/kairos.gif" alt="Kairos demo" width="100%" /></a>
+<h3><a href="https://github.com/dhruvagrawat/kairos">Kairos</a></h3>
+Zero-backend market-microstructure terminal: live L2 order book, liquidity heatmap and a paper-trading market maker.<br/>
+<sub>TypeScript · WebSockets · Canvas</sub><br/>
+<a href="https://github.com/dhruvagrawat/kairos">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://dino.dhruvagrawat.com"><img src="assets/voltbot.gif" alt="Voltbot demo" width="100%" /></a>
+<h3><a href="https://dino.dhruvagrawat.com">Voltbot</a></h3>
+An original, fully offline neon-arcade endless runner for Android, starring pixel robots.<br/>
+<sub>Expo · React Native · Next.js</sub><br/>
+<a href="https://dino.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/dino">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://v0-applyo-app-dashboard.vercel.app"><img src="assets/applyo.gif" alt="Applyo demo" width="100%" /></a>
+<h3><a href="https://v0-applyo-app-dashboard.vercel.app">Applyo</a></h3>
+AI job-application assistant: tailored resumes and cover letters, ATS checks and interview prep.<br/>
+<sub>Next.js · Supabase · Gemini</sub><br/>
+<a href="https://v0-applyo-app-dashboard.vercel.app">▶ Live</a> · <a href="https://github.com/dhruvagrawat/app-applyo">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://cartpool-one.vercel.app"><img src="assets/cartpool.gif" alt="Cart Pool demo" width="100%" /></a>
+<h3><a href="https://cartpool-one.vercel.app">Cart Pool</a></h3>
+Shopify app for buying together: shared carts, group carts and volume discounts.<br/>
+<sub>Shopify Functions · Drizzle · Supabase</sub><br/>
+<a href="https://cartpool-one.vercel.app">▶ Live</a> · <a href="https://github.com/dhruvagrawat/cartpool">🔒 Code (private)</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://virus-checker.dhruvagrawat.com"><img src="assets/hookx.gif" alt="HookX demo" width="100%" /></a>
+<h3><a href="https://virus-checker.dhruvagrawat.com">HookX</a></h3>
+Check a link before you click it: a terminal-style URL scanner powered by VirusTotal.<br/>
+<sub>Next.js · VirusTotal API</sub><br/>
+<a href="https://virus-checker.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/Virustotal-link-checker">🔒 Code (private)</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://convert.dhruvagrawat.com"><img src="assets/convert.gif" alt="Convert demo" width="100%" /></a>
+<h3><a href="https://convert.dhruvagrawat.com">Convert</a></h3>
+Private file converter and photo editor: images, PDFs and Office files, nothing uploaded.<br/>
+<sub>Next.js · TypeScript</sub><br/>
+<a href="https://convert.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/Convert">Code</a>
+</td>
+</tr>
+</table>
 
-[![An image of @dhruvagrawat's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dhruvagrawat)](https://holopin.io/@dhruvagrawat)
+### More I've built
+
+| | |
+|---|---|
+| **[Nakime Volt](https://github.com/dhruvagrawat/nakime/tree/volt)** | Self-hosted security operations dashboard (Wazuh SIEM, Suricata IDS, CVE intel) on a GPU-rendered globe. My enterprise edition of OSIRIS. |
+| **[Hide & Speak](https://github.com/dhruvagrawat/hide-and-speak)** | Privacy-first Android chat where photos arrive blurred, pixelated or noir until tapped. Self-hostable on Supabase. |
+| **[Caelestia, my fork](https://github.com/dhruvagrawat/caelestia/tree/personal)** | Hyprland desktop shell with a Lights tab that syncs Bluetooth LED strips to the keyboard colour or the screen. |
+| **[Quadcydle](https://github.com/dhruvagrawat/quadcydle.com)** | My studio's site: builds, hosts, runs and grows websites, stores and apps. [quadcydle.com](https://quadcydle.com) |
+| **[dhruvagrawat.com](https://github.com/dhruvagrawat/dhruvagrawat.com)** | My site: portfolio, writing, a 3D travel globe and 30+ free browser tools. |
+| **[StudyNotion](https://github.com/dhruvagrawat/Ed-Tech-platform)** · **[Discord clone](https://github.com/dhruvagrawat/discord-chat-app)** · **[Air Painter](https://github.com/dhruvagrawat/Virtual-Painter-with-Hand-Tracking-using-Mediapipe-and-OpenCV)** | Earlier work: a MERN ed-tech platform, a real-time Discord clone, and drawing in the air with hand tracking. |
+
+<p align="right"><a href="https://dhruvagrawat.com/projects">See every project with demos →</a></p>
+
+## 🛠 What I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,tailwind,supabase,postgres,mongodb,prisma,threejs,docker,cloudflare,vercel,linux,git&perline=9" alt="Tech I use" />
+</p>
+
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvagrawat&layout=compact&hide_border=true" alt="Top languages" height="160" />
+  <img src="https://leetcard.jacoblin.cool/dhruvagrawat?theme=dark&font=Noto%20Serif%20Georgian" alt="LeetCode stats" height="160" />
+</p>
+
+<p align="center">
+  <a href="https://holopin.io/@dhruvagrawat"><img src="https://holopin.me/dhruvagrawat" alt="Holopin badges" /></a>
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/dhruvagrawat">Instagram</a> ·
+  <a href="https://www.leetcode.com/dhruvagrawat">LeetCode</a> ·
+  <a href="https://auth.geeksforgeeks.org/user/dhruvagrawat">GeeksforGeeks</a>
+</p>
