@@ -17,6 +17,15 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://talos.dhruvagrawat.com"><img src="assets/talos.gif" alt="TALOS demo: a car drives itself through a simulated city using only its four virtual cameras" width="100%" /></a>
+<h3><a href="https://talos.dhruvagrawat.com">TALOS</a> <sub>new</sub></h3>
+Self-driving from the cameras you already have. Phones, dashcams and GoPros become the car's eyes; a Rust brain fuses them, plans and drives in 1–3 µs per decision. Watch it drive a 3D city right in your browser.<br/>
+<sub>Rust · WebAssembly · three.js · Node.js · WebSockets</sub><br/>
+<a href="https://talos.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/TALOS">Code</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://fly-brain-sim.vercel.app"><img src="assets/flybrain.gif" alt="Flybrain demo" width="100%" /></a>
 <h3><a href="https://fly-brain-sim.vercel.app">Flybrain</a></h3>
@@ -50,11 +59,11 @@ Fresh software jobs straight from company career pages, with a Kanban tracker on
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/dhruvagrawat/kairos"><img src="assets/kairos.gif" alt="Kairos demo" width="100%" /></a>
-<h3><a href="https://github.com/dhruvagrawat/kairos">Kairos</a></h3>
+<a href="https://kairos.dhruvagrawat.com"><img src="assets/kairos.gif" alt="Kairos demo" width="100%" /></a>
+<h3><a href="https://kairos.dhruvagrawat.com">Kairos</a></h3>
 Zero-backend market-microstructure terminal: live L2 order book, liquidity heatmap and a paper-trading market maker.<br/>
 <sub>TypeScript · WebSockets · Canvas</sub><br/>
-<a href="https://github.com/dhruvagrawat/kairos">Code</a>
+<a href="https://kairos.dhruvagrawat.com">▶ Live</a> · <a href="https://github.com/dhruvagrawat/kairos">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://dino.dhruvagrawat.com"><img src="assets/voltbot.gif" alt="Voltbot demo" width="100%" /></a>
